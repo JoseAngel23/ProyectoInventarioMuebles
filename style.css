@@ -1,0 +1,166 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e3f2fd; /* Light Blue Background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  min-height: 100vh; /* Ensure full viewport height */
+  flex-direction: column;
+ }
+ 
+
+ header {
+  background-color: #1976d2; /* Primary Blue Header Background */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+ }
+ 
+
+ main {
+  width: 90%; /* Adjust width as needed */
+  max-width: 800px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+ }
+ 
+
+ /* Form Styles */
+ .form-container {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #bbdefb; /* Light Blue Border for Form */
+  border-radius: 6px;
+  background-color: #f9fbe7; /* Light Yellow Background for Form */
+ }
+ 
+
+ .form-container h2 {
+  color: #1976d2; /* Primary Blue for Form Title */
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+ }
+ 
+
+ .form-group {
+  margin-bottom: 20px;
+ }
+ 
+
+ .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #424242;
+ }
+ 
+
+ .form-group input {
+  width: calc(100% - 16px);
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1rem;
+ }
+ 
+
+ button {
+  background-color: #1976d2; /* Primary Blue Button */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+ }
+ 
+
+ button:hover {
+  background-color: #1565c0; /* Darker Blue on Hover */
+ }
+ 
+
+ /* Table Styles */
+ .inventory-list h2 {
+  color: #1976d2; /* Primary Blue for Inventory Title */
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+ }
+ 
+
+ .inventory-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+ }
+ 
+
+ .inventory-list th,
+ .inventory-list td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+ }
+ 
+
+ .inventory-list th {
+  background-color: #bbdefb; /* Light Blue Table Header */
+  color: #333;
+  font-weight: bold;
+ }
+ 
+
+ .inventory-list tbody tr:nth-child(even) {
+  background-color: #f9f9f9; /* Light Gray for Even Rows */
+ }
+ 
+
+ /* Responsive Table Styles */
+ @media screen and (max-width: 600px) {
+  .inventory-list table,
+  .inventory-list thead,
+  .inventory-list tbody,
+  .inventory-list th,
+  .inventory-list td,
+  .inventory-list tr {
+  display: block;
+  }
+  .inventory-list thead tr {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  }
+  .inventory-list tr {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  }
+  .inventory-list td {
+  border: none;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  padding-left: 50%;
+  }
+  .inventory-list td:before {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 45%;
+  padding-right: 10px;
+  white-space: nowrap;
+  content: attr(data-label);
+  font-weight: bold;
+  }
+ }
